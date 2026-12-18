@@ -4,4 +4,4 @@ Kumpulan writeup CTF-ku selama belajar cyber security.
 
 ## OverTheWire Bandit
 
-Belum ada level yang selesai. Daftar write-up akan ditambah di sini setiap level selesai.
+- [Level 0](overthewire/bandit/level-00.md)
