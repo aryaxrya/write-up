@@ -12,10 +12,6 @@ Tulis langkah yang kamu lakukan, termasuk perintah yang kamu jalankan.
 # perintah yang kamu gunakan
 ```
 
-## Hasil
-
-Tulis hasil yang kamu dapatkan.
-
 ## Yang kupelajari
 
 Tulis hal baru yang kamu pelajari dari level ini.
