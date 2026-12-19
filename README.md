@@ -16,3 +16,4 @@ Kumpulan writeup CTF-ku dari Bandit OverTheWire.
 - [Level 9](overthewire/bandit/level-09.md)
 - [Level 10](overthewire/bandit/level-10.md)
 - [Level 11](overthewire/bandit/level-11.md)
+- [Level 12](overthewire/bandit/level-12.md)
