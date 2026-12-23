@@ -24,3 +24,4 @@ Kumpulan writeup CTF-ku dari Bandit OverTheWire.
 - [Level 17](overthewire/bandit/level-17.md)
 - [Level 18](overthewire/bandit/level-18.md)
 - [Level 19](overthewire/bandit/level-19.md)
+- [Level 20](overthewire/bandit/level-20.md)
