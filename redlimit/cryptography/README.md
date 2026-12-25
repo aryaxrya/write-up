@@ -3,3 +3,4 @@
 - [Base of Operations](base-of-operations.md)
 - [Rotten Message](rotten-message.md)
 - [ROTA](rota.md)
+- [XOR Me Once](xor-me-once.md)
