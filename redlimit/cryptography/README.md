@@ -1,3 +1,3 @@
 # Cryptography
 
-Writeup akan ditambah setelah challenge selesai.
+- [Base of Operations](base-of-operations.md)
