@@ -46,4 +46,5 @@ Menemukan flag berformat `REDLIMIT{...}` dari pesan intelijen yang tersadap di d
 
 ## Yang kupelajari
 
-Kelemahan klasik Caesar Cipher: karena ruang kuncinya sangat kecil (hanya 25 kemungkinan pergeseran selain 0), cipher ini sangat mudah dipecahkan hanya dengan brute force atau analisis format teks yang diketahui (known-plaintext, seperti awalan `REDLIMIT{`).
+1. Kelemahan klasik Caesar Cipher: karena ruang kuncinya sangat kecil (hanya 25 kemungkinan pergeseran selain 0), cipher ini sangat mudah dipecahkan hanya dengan brute force atau analisis format teks yang diketahui (known-plaintext, seperti awalan `REDLIMIT{`).
+2. Operasi modulo pada kode ASCII: dalam Python, kombinasi `ord()`, pengurangan basis alfabet (65 untuk `A` dan 97 untuk `a`), operator modulo `% 26`, serta `chr()` memastikan huruf yang digeser tetap berputar rapi di dalam rentang `A–Z` atau `a–z`.
