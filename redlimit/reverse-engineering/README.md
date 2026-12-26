@@ -1,3 +1,3 @@
 # Reverse Engineering
 
-Writeup akan ditambah setelah challenge selesai.
+- [Strings Attached](strings-attached.md)
